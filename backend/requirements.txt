@@ -1,0 +1,20 @@
+fastapi==0.121.2
+uvicorn[standard]==0.38.0
+sqlalchemy==2.0.44
+pydantic==2.13.4
+pydantic-settings==2.14.2
+python-dotenv==1.2.1
+google-genai==2.11.0
+langchain==1.3.13
+langchain-core==1.4.9
+langchain-google-genai==4.2.7
+langchain-tavily==0.2.18
+langchain-mcp-adapters==0.2.2
+mcp==1.27.0
+# Local stdio MCP server used by the example MCP_SERVERS_JSON configuration.
+# Keep this release: newer releases require MCP 2.x, which the adapter below does not support.
+mcp-server-fetch==2026.7.10
+langgraph==1.2.9
+httpx==0.28.1
+requests==2.34.2
+pytest==9.0.1
